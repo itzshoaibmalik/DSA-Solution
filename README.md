@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/0070-climbing-stairs) |
 | [0367-valid-perfect-square](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/0509-fibonacci-number) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/0169-majority-element) |
 | [0888-fair-candy-swap](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/0888-fair-candy-swap) |
 | [2965-find-missing-and-repeated-values](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/2965-find-missing-and-repeated-values) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/0020-valid-parentheses) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/itzshoaibmalik/DSA-Solution/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
